@@ -19,7 +19,7 @@
 
   <ItemGroup>
     <!-- MediatR for CQRS pattern -->
-    <PackageReference Include="MediatR" Version="14.2.0" />
+    <PackageReference Include="MediatR" Version="15.0.0" />
     
     <!-- Entity Framework Core for SQL Server -->
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.19" />
